@@ -1,0 +1,69 @@
+Nucleus UI License
+Copyright (c) 2026 NEOX HUB. All rights reserved.
+
+Nucleus UI ("the Library") is the property of NEOX HUB. By loading, using, or
+accessing the Library you agree to the terms below.
+
+
+1. PERMITTED USE
+
+You may:
+
+  (a) Load and use the Library in your own Roblox scripts and hubs, free of
+      charge, including in free, paid, public, or private projects.
+
+  (b) Build your menus and interfaces with the Library and distribute or sell
+      your own script that loads the Library from its official source.
+
+  (c) Load the Library at runtime using the official loadstring/URL provided
+      by NEOX HUB.
+
+
+2. RESTRICTIONS
+
+You may NOT, without the prior written permission of NEOX HUB:
+
+  (a) Modify, edit, patch, decompile, de-obfuscate, or create derivative
+      versions of the Library.
+
+  (b) Copy, re-upload, mirror, or host your own copy of the Library's source
+      or build.
+
+  (c) Rename, rebrand, or remove the "Nucleus UI" / "NEOX HUB" name, credit,
+      or notices.
+
+  (d) Sell, sublicense, or otherwise redistribute the Library itself (as
+      opposed to your own script that merely loads it).
+
+  (e) Present any changed or re-hosted version as the official Nucleus UI.
+
+
+3. OFFICIAL SOURCE
+
+The Library must be loaded from the official source published by NEOX HUB.
+Hosting or distributing your own copy of the Library is not permitted.
+
+
+4. OWNERSHIP
+
+The Library, including its code, design, and name, remains the exclusive
+property of NEOX HUB. No ownership or intellectual-property rights are
+transferred to you by these terms.
+
+
+5. NO WARRANTY
+
+THE LIBRARY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+NEOX HUB BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE LIBRARY OR ITS USE.
+
+
+6. TERMINATION
+
+Any breach of these terms ends your permission to use the Library
+immediately.
+
+
+For permissions beyond this license, contact NEOX HUB.
